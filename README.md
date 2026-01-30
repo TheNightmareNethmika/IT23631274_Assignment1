@@ -1,58 +1,38 @@
 # IT3040 Assignment 1 – Playwright Automation (SwiftTranslator)
 
-This repository contains Playwright tests that automate the functional + UI scenarios from your Excel sheet.
+This repository contains Playwright-based automated test cases created for **IT3040 – IT Project Management (Semester 1)** Assignment 1.
+
+The automation validates **Singlish → Sinhala conversion accuracy** and **basic UI behavior** of the SwiftTranslator web application:
+https://www.swifttranslator.com/
+
+---
+
+## Project Overview
+
+- **Course**: IT3040 – IT Project Management  
+- **Assignment**: Assignment 1  
+- **Student Registration Number**: IT23631274  
+- **Tool Used**: Playwright (TypeScript)
+
+The project automates:
+- Positive functional test cases  
+- Negative functional test cases  
+- Positive UI test cases  
+- Negative UI test cases  
+
+All test cases are derived from the Excel test case sheet prepared according to Appendix 2.
+
+---
 
 ## Prerequisites
-- Node.js 18+ (Node 20+ recommended)
-- Internet connection (tests open the public site)
 
-## Setup
+- Node.js **18 or higher** (Node 20 recommended)
+- Stable internet connection (tests access a public website)
+
+---
+
+## Setup Instructions
+
+1. Clone the repository:
 ```bash
-npm install
-npm run install:browsers
-```
-
-## Run tests
-```bash
-npm test
-```
-
-## View the HTML report
-```bash
-npm run report
-```
-
-## Notes
-- **Positive functional tests** assert that the Sinhala output matches the Excel “Expected output”.
-- **Negative functional tests** are written so the **test PASSES when the site output does NOT match** the “ideal expected output” (because these are scenarios where the system is expected to behave incorrectly).
-- **UI tests** check:
-  - Clear button resets both input and output (positive UI)
-  - Mixed capitalization is not normalized (negative UI)
-
-## Files
-- `tests/Pos_Fun_FromExcel.spec.ts`
-- `tests/Neg_Fun_FromExcel.spec.ts`
-- `tests/Pos_UI.spec.ts`
-- `tests/Neg_UI.spec.ts`
-- `tests/utils.ts`
-
-## Troubleshooting (VS Code / TypeScript)
-If you see errors like **"Cannot find module '@playwright/test'"** or **"page implicitly has an 'any' type"**:
-
-1) Make sure you opened the **project root folder** (the one that contains `package.json`).
-   - In your case: open the folder **`IT23631274`**, not the parent folder.
-
-2) Install dependencies inside that folder:
-```bash
-npm install
-```
-
-3) Restart VS Code TypeScript server:
-- `Ctrl + Shift + P` → **TypeScript: Restart TS Server**
-
-4) If browsers are missing:
-```bash
-npm run install:browsers
-```
-
-This repo also includes a `tsconfig.json` so VS Code can correctly load Playwright types.
+git clone https://github.com/TheNightmareNethmika/IT23631274_Assignment1.git
