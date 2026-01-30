@@ -1,0 +1,16 @@
+{
+  "name": "it23631274-swifttranslator-tests",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^22.16.0"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install --with-deps"
+  }
+}
